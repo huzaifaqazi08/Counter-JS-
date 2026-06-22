@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white min-h-screen relative">
+
+
+<div class="absolute top-4 left-0 right-0 flex justify-center gap-8 text-2xl  ">
+    <button id="reset" class="">↻</button>
+</div>
+     <button id="subtractBtn" class="absolute left-6  mt-80 my-auto bg-slate-700 p-6 rounded-xl text-3xl">
+          -
+     </button>
+
+   <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <h1 id="count" class="text-[150px] font-bold">0</h1>
+</div>
+
+  
+    <button id="addBtn" class="absolute right-6 mt-80 my-auto bg-slate-700 p-6 rounded-xl text-3xl">
+       +
+    </button>
+    <script src="script.js"></script>
+</body>
+
+</html>
